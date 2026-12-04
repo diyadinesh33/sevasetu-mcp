@@ -59,11 +59,6 @@ The demo has one configured officer login, so it demonstrates role separation ra
 - Docker and Docker Compose
 - Simulated Flask SMS gateway
 
-## Scheme configuration: original and demo
-
-The default [app.ini](app/config/app.ini) preserves the original scheme settings, including the **October 31, 2026** application deadline. Since that date has passed, new applications are closed when running the default configuration. The original rules are not changed to make the demo appear open.
-
-For a successful walkthrough, [docker-compose.demo.yml](docker-compose.demo.yml) mounts [app.demo.ini](app/config/app.demo.ini) into the Flask portal, scheduler, and both MCP services. It keeps the same age, block, and SLA rules and sets a separate demonstration deadline of December 31, 2030. The demo configuration is for local testing only.
 
 ## Run locally
 
