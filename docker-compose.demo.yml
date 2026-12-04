@@ -1,0 +1,14 @@
+# Optional local demonstration overlay. All services read the same demo rules.
+services:
+  app:
+    volumes:
+      - ./app/config/app.demo.ini:/app/config/app.ini:ro
+  scheduler:
+    volumes:
+      - ./app/config/app.demo.ini:/app/config/app.ini:ro
+  citizen-mcp:
+    volumes:
+      - ./app/config/app.demo.ini:/app/config/app.ini:ro
+  officer-mcp:
+    volumes:
+      - ./app/config/app.demo.ini:/app/config/app.ini:ro

@@ -1,0 +1,22 @@
+# Local secrets and developer settings
+.env
+.env.*
+!.env.example
+!.env.test.example
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local uploads, logs, and generated database files
+uploads/
+*.log
+*.sqlite3
+
+# Original assignment materials and raw source dataset; the repo uses seed-demo.sql.
+/BRIEF.md
+/DIRECTOR-NOTE.mp3
+/seed/seed.sql

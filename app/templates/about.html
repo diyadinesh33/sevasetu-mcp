@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>About the Scheme</h2>
+<p>This portfolio prototype models a fictional Old Age Pension Scheme. It is not
+implemented by or connected to a government department.</p>
+<p>Demonstration eligibility: fictional-region residents aged 60 years and above.
+One active application is allowed per citizen. Pending applications are handled
+using the configured 15-day demo SLA and deemed-approval rule.</p>
+<p>Example pension amount: Rs. 250 per month. No payment or bank transfer is made.</p>
+<p>Required at application: a mobile number (for OTP), bank account and IFSC, and one
+age proof document (birth certificate, school leaving certificate or Voter ID; JPG,
+PNG or PDF up to 5 MB).</p>
+<p>One active application per applicant. A pending application can be withdrawn
+from the status portal and a fresh one submitted.</p>
+{% endblock %}
